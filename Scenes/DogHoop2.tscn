@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://0ipqly6cgsol"]
+
+[ext_resource type="Texture2D" uid="uid://cax75c5i1bcsi" path="res://Materials/Metals/SheetMetal002_2K-PNG_Color.png" id="1_4demt"]
+[ext_resource type="Script" uid="uid://b2bfcofqpwuig" path="res://Scripts/DogHoop.gd" id="1_bsf2t"]
+[ext_resource type="Texture2D" uid="uid://o1mhntfwxmch" path="res://Materials/Metals/SheetMetal002_2K-PNG_NormalGL.png" id="2_plb25"]
+[ext_resource type="Texture2D" uid="uid://cvwtq3ejur71f" path="res://Materials/Metals/SheetMetal002_2K-PNG_Metalness.png" id="3_t55aj"]
+[ext_resource type="Texture2D" uid="uid://bgo40eobxncck" path="res://Materials/Metals/SheetMetal002_2K-PNG_NormalDX.png" id="4_ckhwv"]
+[ext_resource type="Texture2D" uid="uid://46ikhsta3bh3" path="res://Materials/Metals/SheetMetal002_2K-PNG_Roughness.png" id="5_pvv7e"]
+[ext_resource type="PackedScene" uid="uid://dry6ftittqns3" path="res://Scenes/FireworksAndConfetti.tscn" id="7_i1hyy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ib8v"]
+albedo_color = Color(18.892, 15.899, 0, 1)
+metallic = 1.0
+metallic_specular = 0.0
+emission_enabled = true
+emission = Color(16.752, 14.097, 0, 1)
+emission_energy_multiplier = 16.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vpwe"]
+albedo_texture = ExtResource("1_4demt")
+metallic = 1.0
+metallic_texture = ExtResource("3_t55aj")
+roughness_texture = ExtResource("5_pvv7e")
+normal_enabled = true
+normal_texture = ExtResource("4_ckhwv")
+bent_normal_enabled = true
+bent_normal_texture = ExtResource("2_plb25")
+uv1_scale = Vector3(3, 3, 3)
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bsf2t"]
+size = Vector3(2.0559692, 1.9779205, 1)
+
+[node name="Dog Hoop 2" type="CSGCombiner3D" unique_id=741371723]
+transform = Transform3D(0.03501232, -0.020211173, -0.108530946, 0, 0.9997955, -0.0021966794, 0.9993869, 0.0007080742, 0.003802252, 0, 0, 0)
+use_collision = true
+script = ExtResource("1_bsf2t")
+
+[node name="Hoop 2" type="CSGTorus3D" parent="." unique_id=1935893253]
+transform = Transform3D(-0.00034300145, -0.022632608, 1.7117226, 1.6532943, 0.009235635, 0.0012127702, -0.21772988, 5.9470525, 0.55197966, 2.7844, 3.3849227, 0.8514946)
+inner_radius = 0.5763427
+outer_radius = 0.60183835
+material = SubResource("StandardMaterial3D_1ib8v")
+
+[node name="Hoop 2 Base" type="CSGPolygon3D" parent="." unique_id=1025854684]
+transform = Transform3D(0.9994472, 1.3397117e-10, -0.0016063679, 0.0006723562, 0.99979544, 0.0009766102, 0.30601588, -0.18618688, 0.4444938, 2.2858877, -0.005803737, 1.503479)
+polygon = PackedVector2Array(0.064887404, -0.008184791, 0.29181218, 0.36435676, 0.16514587, 2.1636953, -0.22203493, 2.6824727, 0.49847984, 2.4168153, 1.2118068, 2.6926465, 0.8163252, 2.1686196, 0.6403949, 0.33386457, 0.92978024, 0.002902031)
+material = SubResource("StandardMaterial3D_5vpwe")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=501455957]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=930725812]
+transform = Transform3D(0.9999639, 1.9965228e-08, 6.3329935e-08, -2.8056093e-08, 0.9999724, 4.590993e-08, 3.963709e-06, -9.289943e-08, 0.9999783, 2.8114438, 3.3706546, 0.5948175)
+shape = SubResource("BoxShape3D_bsf2t")
+
+[node name="FireworksAndConfetti" parent="." unique_id=1738904907 instance=ExtResource("7_i1hyy")]
+transform = Transform3D(0.99994636, 0, -0.010358626, 0, 1, 0, 0.010358626, 0, 0.99994636, 2.8837986, 3.358314, 0.9213567)
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bkdl5pb1e3igu"]
+
+[ext_resource type="PackedScene" uid="uid://c6o4c4o5dlmt3" path="res://addons/brackeys_3d_game_assets/dungeon_assets/building/pillar.glb" id="1_kncio"]
+[ext_resource type="Texture2D" uid="uid://otdi14qcibbf" path="res://Materials/Concrete/Precast Concrete 2/Unused Assets/Concrete017.png" id="2_3j2vb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hfl5q"]
+albedo_texture = ExtResource("2_3j2vb")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kncio"]
+size = Vector3(1.5, 4, 1.5)
+
+[node name="pillar2" unique_id=700645648 instance=ExtResource("1_kncio")]
+
+[node name="pillar" parent="." index="0" unique_id=119865979]
+surface_material_override/0 = SubResource("StandardMaterial3D_hfl5q")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="pillar" index="0" unique_id=1853467542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2040138e-05, 2, 5.9604645e-08)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pillar/StaticBody3D" index="0" unique_id=555157231]
+shape = SubResource("BoxShape3D_kncio")

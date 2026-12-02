@@ -1,0 +1,439 @@
+[gd_scene format=3 uid="uid://38slxemfa443"]
+
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/beam.tscn" id="beam"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/ceiling.tscn" id="ceiling"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/doorway.tscn" id="doorway"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/door_wood.tscn" id="door_wood"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/engawa.tscn" id="engawa"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/fence.tscn" id="fence"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/floor_wood.tscn" id="floor_wood"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/foundation.tscn" id="foundation"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/fusuma.tscn" id="fusuma"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/gable.tscn" id="gable"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/lattice_window.tscn" id="lattice_window"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/low_table.tscn" id="low_table"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/plaster_wall.tscn" id="plaster_wall"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/post.tscn" id="post"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/roof_eave.tscn" id="roof_eave"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/roof_ridge.tscn" id="roof_ridge"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/roof_slope.tscn" id="roof_slope"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/shoji.tscn" id="shoji"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/step.tscn" id="step"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/stone_path.tscn" id="stone_path"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/tatami.tscn" id="tatami"]
+[ext_resource type="PackedScene" path="res://addons/kominka_modular_home/scenes/zabuton.tscn" id="zabuton"]
+
+[sub_resource type="StandardMaterial3D" id="ground_mat"]
+albedo_color = Color(0.27, 0.3, 0.24, 1)
+
+[sub_resource type="BoxMesh" id="ground"]
+material = SubResource("ground_mat")
+size = Vector3(13, 0.1, 11)
+
+[node name="Exterior" type="Node3D" unique_id=2085830178]
+metadata/yaw = 0.6
+metadata/pitch = 0.48
+metadata/distance = 16.5
+metadata/focus = Vector3(0, 1.2, 0)
+
+[node name="Architecture" type="Node3D" parent="." unique_id=659341151]
+
+[node name="foundation_000" parent="Architecture" unique_id=160844780 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0, -1.8)
+
+[node name="floor_wood_001" parent="Architecture" unique_id=1175385674 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.45, -1.8)
+
+[node name="foundation_003" parent="Architecture" unique_id=1921679736 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0, 0)
+
+[node name="floor_wood_004" parent="Architecture" unique_id=889151682 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.45, 0)
+
+[node name="foundation_006" parent="Architecture" unique_id=1395094573 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0, 1.8)
+
+[node name="floor_wood_007" parent="Architecture" unique_id=2024258562 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.45, 1.8)
+
+[node name="foundation_009" parent="Architecture" unique_id=1361045876 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0, -1.8)
+
+[node name="floor_wood_010" parent="Architecture" unique_id=357135359 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.45, -1.8)
+
+[node name="foundation_012" parent="Architecture" unique_id=1922146006 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0, 0)
+
+[node name="floor_wood_013" parent="Architecture" unique_id=331081122 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.45, 0)
+
+[node name="foundation_015" parent="Architecture" unique_id=28140428 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0, 1.8)
+
+[node name="floor_wood_016" parent="Architecture" unique_id=1651225176 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.45, 1.8)
+
+[node name="foundation_018" parent="Architecture" unique_id=1139750528 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, -1.8)
+
+[node name="floor_wood_019" parent="Architecture" unique_id=789119245 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.45, -1.8)
+
+[node name="foundation_021" parent="Architecture" unique_id=1087625907 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, 0)
+
+[node name="floor_wood_022" parent="Architecture" unique_id=1339847312 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.45, 0)
+
+[node name="foundation_024" parent="Architecture" unique_id=1850169858 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, 1.8)
+
+[node name="floor_wood_025" parent="Architecture" unique_id=350196773 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.45, 1.8)
+
+[node name="foundation_027" parent="Architecture" unique_id=339951643 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0, -1.8)
+
+[node name="floor_wood_028" parent="Architecture" unique_id=1098921948 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0.45, -1.8)
+
+[node name="foundation_030" parent="Architecture" unique_id=1872650960 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0, 0)
+
+[node name="floor_wood_031" parent="Architecture" unique_id=1020005824 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0.45, 0)
+
+[node name="foundation_033" parent="Architecture" unique_id=656935794 instance=ExtResource("foundation")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0, 1.8)
+
+[node name="floor_wood_034" parent="Architecture" unique_id=341679302 instance=ExtResource("floor_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0.45, 1.8)
+
+[node name="post_036" parent="Architecture" unique_id=43969831 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.57, -2.7)
+
+[node name="post_037" parent="Architecture" unique_id=1396694340 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.57, 2.7)
+
+[node name="post_038" parent="Architecture" unique_id=319211691 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.57, -2.7)
+
+[node name="post_039" parent="Architecture" unique_id=991778042 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.57, 2.7)
+
+[node name="post_040" parent="Architecture" unique_id=2091128438 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, -2.7)
+
+[node name="post_041" parent="Architecture" unique_id=1455202117 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, 2.7)
+
+[node name="post_042" parent="Architecture" unique_id=1162227898 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 0.57, -2.7)
+
+[node name="post_043" parent="Architecture" unique_id=916252420 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 0.57, 2.7)
+
+[node name="post_044" parent="Architecture" unique_id=1732069200 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0.57, -2.7)
+
+[node name="post_045" parent="Architecture" unique_id=225394758 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0.57, 2.7)
+
+[node name="post_046" parent="Architecture" unique_id=689900482 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.57, -0.9)
+
+[node name="post_047" parent="Architecture" unique_id=604957603 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.57, 0.9)
+
+[node name="post_048" parent="Architecture" unique_id=630569090 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0.57, -0.9)
+
+[node name="post_049" parent="Architecture" unique_id=685481639 instance=ExtResource("post")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0.57, 0.9)
+
+[node name="plaster_wall_050" parent="Architecture" unique_id=1465380297 instance=ExtResource("plaster_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.57, -2.7)
+
+[node name="beam_051" parent="Architecture" unique_id=1817051486 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.87, -2.7)
+
+[node name="beam_052" parent="Architecture" unique_id=321227724 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.87, 2.7)
+
+[node name="doorway_053" parent="Architecture" unique_id=559038859 instance=ExtResource("doorway")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.57, 2.7)
+
+[node name="shoji_054" parent="Architecture" unique_id=1107310307 instance=ExtResource("shoji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1, 0.61, 2.68)
+
+[node name="shoji_055" parent="Architecture" unique_id=83856300 instance=ExtResource("shoji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.61, 2.63)
+
+[node name="plaster_wall_056" parent="Architecture" unique_id=70337364 instance=ExtResource("plaster_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.57, -2.7)
+
+[node name="beam_057" parent="Architecture" unique_id=2136910096 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.87, -2.7)
+
+[node name="beam_058" parent="Architecture" unique_id=337769212 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.87, 2.7)
+
+[node name="doorway_059" parent="Architecture" unique_id=1297309106 instance=ExtResource("doorway")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.57, 2.7)
+
+[node name="shoji_060" parent="Architecture" unique_id=2072407803 instance=ExtResource("shoji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3, 0.61, 2.68)
+
+[node name="shoji_061" parent="Architecture" unique_id=729611365 instance=ExtResource("shoji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.61, 2.63)
+
+[node name="plaster_wall_062" parent="Architecture" unique_id=875462701 instance=ExtResource("plaster_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.57, -2.7)
+
+[node name="beam_063" parent="Architecture" unique_id=451781377 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.87, -2.7)
+
+[node name="beam_064" parent="Architecture" unique_id=2042126620 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.87, 2.7)
+
+[node name="doorway_065" parent="Architecture" unique_id=55491648 instance=ExtResource("doorway")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.57, 2.7)
+
+[node name="shoji_066" parent="Architecture" unique_id=76323725 instance=ExtResource("shoji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.61, 2.68)
+
+[node name="shoji_067" parent="Architecture" unique_id=252757901 instance=ExtResource("shoji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3, 0.61, 2.63)
+
+[node name="plaster_wall_068" parent="Architecture" unique_id=1973084044 instance=ExtResource("plaster_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0.57, -2.7)
+
+[node name="beam_069" parent="Architecture" unique_id=2074785129 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.87, -2.7)
+
+[node name="beam_070" parent="Architecture" unique_id=1483013621 instance=ExtResource("beam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.87, 2.7)
+
+[node name="doorway_071" parent="Architecture" unique_id=1897057757 instance=ExtResource("doorway")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0.57, 2.7)
+
+[node name="door_wood_072" parent="Architecture" unique_id=1071095757 instance=ExtResource("door_wood")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.13, 0.61, 2.66)
+
+[node name="plaster_wall_073" parent="Architecture" unique_id=426088278 instance=ExtResource("plaster_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 0.57, -1.8)
+
+[node name="beam_074" parent="Architecture" unique_id=656976080 instance=ExtResource("beam")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 2.87, -1.8)
+
+[node name="lattice_window_075" parent="Architecture" unique_id=287006167 instance=ExtResource("lattice_window")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 0.57, 0)
+
+[node name="beam_076" parent="Architecture" unique_id=1132464258 instance=ExtResource("beam")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 2.87, 0)
+
+[node name="plaster_wall_077" parent="Architecture" unique_id=841933921 instance=ExtResource("plaster_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 0.57, 1.8)
+
+[node name="beam_078" parent="Architecture" unique_id=1275925167 instance=ExtResource("beam")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 2.87, 1.8)
+
+[node name="plaster_wall_079" parent="Architecture" unique_id=1350505049 instance=ExtResource("plaster_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 0.57, -1.8)
+
+[node name="beam_080" parent="Architecture" unique_id=840380504 instance=ExtResource("beam")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 2.87, -1.8)
+
+[node name="lattice_window_081" parent="Architecture" unique_id=1914114955 instance=ExtResource("lattice_window")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 0.57, 0)
+
+[node name="beam_082" parent="Architecture" unique_id=2022823859 instance=ExtResource("beam")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 2.87, 0)
+
+[node name="plaster_wall_083" parent="Architecture" unique_id=818048403 instance=ExtResource("plaster_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 0.57, 1.8)
+
+[node name="beam_084" parent="Architecture" unique_id=1381839393 instance=ExtResource("beam")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 2.87, 1.8)
+
+[node name="engawa_085" parent="Architecture" unique_id=108926977 instance=ExtResource("engawa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0, 3.15)
+
+[node name="engawa_090" parent="Architecture" unique_id=1079015679 instance=ExtResource("engawa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0, 3.15)
+
+[node name="engawa_095" parent="Architecture" unique_id=1836884740 instance=ExtResource("engawa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, 3.15)
+
+[node name="engawa_100" parent="Architecture" unique_id=677028579 instance=ExtResource("engawa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0, 3.15)
+
+[node name="step_107" parent="Architecture" unique_id=20256532 instance=ExtResource("step")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0, 3.9)
+
+[node name="tatami_108" parent="Architecture" unique_id=322211093 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0.57, -0.9)
+
+[node name="tatami_109" parent="Architecture" unique_id=90196065 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0.57, 0.9)
+
+[node name="tatami_110" parent="Architecture" unique_id=662921950 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0.57, -0.9)
+
+[node name="tatami_111" parent="Architecture" unique_id=667625533 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0.57, 0.9)
+
+[node name="tatami_112" parent="Architecture" unique_id=157700205 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0.57, -0.9)
+
+[node name="tatami_113" parent="Architecture" unique_id=2056797592 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0.57, 0.9)
+
+[node name="tatami_114" parent="Architecture" unique_id=553299311 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0.57, -0.9)
+
+[node name="tatami_115" parent="Architecture" unique_id=41428013 instance=ExtResource("tatami")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0.57, 0.9)
+
+[node name="doorway_116" parent="Architecture" unique_id=543305614 instance=ExtResource("doorway")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.57, -1.8)
+
+[node name="doorway_117" parent="Architecture" unique_id=1235156403 instance=ExtResource("doorway")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.57, 0)
+
+[node name="fusuma_118" parent="Architecture" unique_id=1519703677 instance=ExtResource("fusuma")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.02, 0.61, -2.22)
+
+[node name="Furnishings" type="Node3D" parent="." unique_id=1261982495]
+
+[node name="low_table_119" parent="Furnishings" unique_id=1421764037 instance=ExtResource("low_table")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.63, 0.25)
+
+[node name="zabuton_120" parent="Furnishings" unique_id=1204262516 instance=ExtResource("zabuton")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.63, 1.03)
+
+[node name="zabuton_121" parent="Furnishings" unique_id=807365815 instance=ExtResource("zabuton")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.63, -0.54)
+
+[node name="zabuton_122" parent="Furnishings" unique_id=59346264 instance=ExtResource("zabuton")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.65, 0.63, 0.25)
+
+[node name="Garden" type="Node3D" parent="." unique_id=840746064]
+
+[node name="stone_path_123" parent="Garden" unique_id=1834577773 instance=ExtResource("stone_path")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0, 4.45)
+
+[node name="stone_path_124" parent="Garden" unique_id=1339385192 instance=ExtResource("stone_path")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.73, 0, 5.02)
+
+[node name="stone_path_125" parent="Garden" unique_id=1511110889 instance=ExtResource("stone_path")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0, 5.59)
+
+[node name="fence_126" parent="Garden" unique_id=254892248 instance=ExtResource("fence")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.8, 0, -2.1)
+
+[node name="fence_127" parent="Garden" unique_id=1468830003 instance=ExtResource("fence")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.8, 0, -0.3)
+
+[node name="fence_128" parent="Garden" unique_id=1360858007 instance=ExtResource("fence")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.8, 0, -2.1)
+
+[node name="fence_129" parent="Garden" unique_id=153281671 instance=ExtResource("fence")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.8, 0, -0.3)
+
+[node name="Roof" type="Node3D" parent="." unique_id=1335754214]
+
+[node name="ceiling_002" parent="Roof" unique_id=1689523541 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.91, -1.8)
+
+[node name="ceiling_005" parent="Roof" unique_id=63987794 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.91, 0)
+
+[node name="ceiling_008" parent="Roof" unique_id=849653220 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.91, 1.8)
+
+[node name="ceiling_011" parent="Roof" unique_id=686547452 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.91, -1.8)
+
+[node name="ceiling_014" parent="Roof" unique_id=1969014567 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.91, 0)
+
+[node name="ceiling_017" parent="Roof" unique_id=354298770 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.91, 1.8)
+
+[node name="ceiling_020" parent="Roof" unique_id=319947300 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.91, -1.8)
+
+[node name="ceiling_023" parent="Roof" unique_id=879361200 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.91, 0)
+
+[node name="ceiling_026" parent="Roof" unique_id=980700150 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.91, 1.8)
+
+[node name="ceiling_029" parent="Roof" unique_id=983650304 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.91, -1.8)
+
+[node name="ceiling_032" parent="Roof" unique_id=1503841245 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.91, 0)
+
+[node name="ceiling_035" parent="Roof" unique_id=1836434677 instance=ExtResource("ceiling")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.91, 1.8)
+
+[node name="roof_eave_086" parent="Roof" unique_id=411189283 instance=ExtResource("roof_eave")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.69, 3.1)
+
+[node name="roof_slope_087" parent="Roof" unique_id=1642360687 instance=ExtResource("roof_slope")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.97, 1.55)
+
+[node name="roof_slope_088" parent="Roof" unique_id=305133623 instance=ExtResource("roof_slope")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.7, 2.97, -1.55)
+
+[node name="roof_ridge_089" parent="Roof" unique_id=590385531 instance=ExtResource("roof_ridge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 4.32, 0)
+
+[node name="roof_eave_091" parent="Roof" unique_id=1724716747 instance=ExtResource("roof_eave")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.69, 3.1)
+
+[node name="roof_slope_092" parent="Roof" unique_id=367507202 instance=ExtResource("roof_slope")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.97, 1.55)
+
+[node name="roof_slope_093" parent="Roof" unique_id=1416598840 instance=ExtResource("roof_slope")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.9, 2.97, -1.55)
+
+[node name="roof_ridge_094" parent="Roof" unique_id=746308206 instance=ExtResource("roof_ridge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 4.32, 0)
+
+[node name="roof_eave_096" parent="Roof" unique_id=705928259 instance=ExtResource("roof_eave")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.69, 3.1)
+
+[node name="roof_slope_097" parent="Roof" unique_id=101394201 instance=ExtResource("roof_slope")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.97, 1.55)
+
+[node name="roof_slope_098" parent="Roof" unique_id=75653403 instance=ExtResource("roof_slope")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.9, 2.97, -1.55)
+
+[node name="roof_ridge_099" parent="Roof" unique_id=644536960 instance=ExtResource("roof_ridge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 4.32, 0)
+
+[node name="roof_eave_101" parent="Roof" unique_id=888783789 instance=ExtResource("roof_eave")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.69, 3.1)
+
+[node name="roof_slope_102" parent="Roof" unique_id=831156023 instance=ExtResource("roof_slope")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.97, 1.55)
+
+[node name="roof_slope_103" parent="Roof" unique_id=2008582551 instance=ExtResource("roof_slope")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.7, 2.97, -1.55)
+
+[node name="roof_ridge_104" parent="Roof" unique_id=973003762 instance=ExtResource("roof_ridge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 4.32, 0)
+
+[node name="gable_105" parent="Roof" unique_id=176047700 instance=ExtResource("gable")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.6, 3.145, 0)
+
+[node name="gable_106" parent="Roof" unique_id=1837352131 instance=ExtResource("gable")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 3.145, 0)
+
+[node name="GroundPresentationOnly" type="MeshInstance3D" parent="." unique_id=442338555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.055, 0)
+mesh = SubResource("ground")

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bs72ogkvdd7d6"]
+
+[ext_resource type="Script" uid="uid://ihfg2rofsuk8" path="res://Scripts/proto_controller.gd" id="1_7hdgo"]
+[ext_resource type="PackedScene" uid="uid://bkg7fng8lw1en" path="res://Scenes/chloe_character.tscn" id="2_e5ivc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iof21"]
+radius = 0.4013672
+height = 1.7959598
+
+[node name="proto_controller" type="CharacterBody3D" unique_id=251926979]
+script = ExtResource("1_7hdgo")
+can_sprint = true
+jump_velocity = 2.995
+input_left = "input_left"
+input_right = "input_right"
+input_forward = "input_forward"
+input_back = "input_back"
+
+[node name="Chloe Character" parent="." unique_id=1539410738 instance=ExtResource("2_e5ivc")]
+transform = Transform3D(0.009683728, 0, -0.99995315, 0, 1, 0, 0.99995315, 0, 0.009683728, -0.07789695, 0, 0.13526547)
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=398118020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88053375, 0.0017287731)
+shape = SubResource("CapsuleShape3D_iof21")
+
+[node name="Head" type="Node3D" parent="." unique_id=114030513]
+transform = Transform3D(1, 0, 0, 0, 0.58989185, 0, 0, 0, 1, 0, 1.2976251, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1235716614]
+transform = Transform3D(1, 0, 0, 0, 1.6039995, 0.54861355, 0, -0.32362267, 0.94618624, -0.063, 2, 4)
+fov = 54.734943

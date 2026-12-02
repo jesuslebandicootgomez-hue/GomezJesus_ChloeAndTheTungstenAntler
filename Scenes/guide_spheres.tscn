@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dfm8bf34x4vpt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gnffl"]
+albedo_color = Color(0.07444572, 0.07444573, 0.07444573, 1)
+roughness = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_sq2hu"]
+material = SubResource("StandardMaterial3D_gnffl")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vry8t"]
+roughness = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_vx71s"]
+material = SubResource("StandardMaterial3D_vry8t")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ot4aw"]
+metallic = 1.0
+roughness = 0.1
+
+[sub_resource type="SphereMesh" id="SphereMesh_lad01"]
+material = SubResource("StandardMaterial3D_ot4aw")
+
+[node name="Guide Spheres" type="Node3D" unique_id=613003707]
+
+[node name="BlackSphere" type="MeshInstance3D" parent="." unique_id=185903641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5203154, 0)
+mesh = SubResource("SphereMesh_sq2hu")
+
+[node name="WhiteSphere" type="MeshInstance3D" parent="." unique_id=339373672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7376273, 0)
+mesh = SubResource("SphereMesh_vx71s")
+
+[node name="ReflectiveSphere" type="MeshInstance3D" parent="." unique_id=1276440799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9709036, 0)
+mesh = SubResource("SphereMesh_lad01")

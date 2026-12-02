@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dqghqrcfxeuc"]
+
+[ext_resource type="Texture2D" uid="uid://cax75c5i1bcsi" path="res://Materials/Metals/SheetMetal002_2K-PNG_Color.png" id="1_0fyyl"]
+[ext_resource type="Texture2D" uid="uid://o1mhntfwxmch" path="res://Materials/Metals/SheetMetal002_2K-PNG_NormalGL.png" id="2_jsyxb"]
+[ext_resource type="Texture2D" uid="uid://cvwtq3ejur71f" path="res://Materials/Metals/SheetMetal002_2K-PNG_Metalness.png" id="3_sr44i"]
+[ext_resource type="Texture2D" uid="uid://bgo40eobxncck" path="res://Materials/Metals/SheetMetal002_2K-PNG_NormalDX.png" id="4_xe4w3"]
+[ext_resource type="Texture2D" uid="uid://46ikhsta3bh3" path="res://Materials/Metals/SheetMetal002_2K-PNG_Roughness.png" id="5_lkqdf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ib8v"]
+albedo_color = Color(18.892, 15.899, 0, 1)
+metallic = 1.0
+metallic_specular = 0.0
+emission_enabled = true
+emission = Color(16.752, 14.097, 0, 1)
+emission_energy_multiplier = 16.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vpwe"]
+albedo_texture = ExtResource("1_0fyyl")
+metallic = 1.0
+metallic_texture = ExtResource("3_sr44i")
+roughness_texture = ExtResource("5_lkqdf")
+normal_enabled = true
+normal_texture = ExtResource("4_xe4w3")
+bent_normal_enabled = true
+bent_normal_texture = ExtResource("2_jsyxb")
+uv1_scale = Vector3(3, 3, 3)
+uv1_triplanar = true
+
+[node name="Dog Hoop 1" type="CSGCombiner3D" unique_id=1405767627]
+use_collision = true
+
+[node name="Hoop 1" type="CSGTorus3D" parent="." unique_id=1488849204]
+transform = Transform3D(-0.040907186, -0.66543967, 0, 1.2266736, -0.022191117, 0, 0, 0, 1.174579, 28.677748, 2.4804235, -0.09607506)
+inner_radius = 0.9738257
+material = SubResource("StandardMaterial3D_1ib8v")
+
+[node name="Hoop 1 Base" type="CSGPolygon3D" parent="." unique_id=1321888202]
+transform = Transform3D(0.034105826, -0.021705914, -0.05182557, 0.043222673, 0.99886084, -0.0010489556, 0.99848324, -0.04249759, 0.0018156468, 28.708048, 0.39193445, -0.63077444)
+polygon = PackedVector2Array(0.12894452, 0.021933857, 0.35505503, 0.29956448, 0.36073142, 0.5305152, 0.064267874, 1.0908704, 0.5504095, 0.8354472, 1.0577201, 1.0187634, 0.7037347, 0.53023803, 0.721193, 0.29519063, 0.9154299, -0.0048605707)
+material = SubResource("StandardMaterial3D_5vpwe")

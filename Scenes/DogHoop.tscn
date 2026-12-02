@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://dijm78ad7rmh7"]
+
+[ext_resource type="Texture2D" uid="uid://cax75c5i1bcsi" path="res://Materials/Metals/SheetMetal002_2K-PNG_Color.png" id="1_4demt"]
+[ext_resource type="Script" uid="uid://b2bfcofqpwuig" path="res://Scripts/DogHoop.gd" id="1_plb25"]
+[ext_resource type="Texture2D" uid="uid://o1mhntfwxmch" path="res://Materials/Metals/SheetMetal002_2K-PNG_NormalGL.png" id="2_plb25"]
+[ext_resource type="Texture2D" uid="uid://cvwtq3ejur71f" path="res://Materials/Metals/SheetMetal002_2K-PNG_Metalness.png" id="3_t55aj"]
+[ext_resource type="Texture2D" uid="uid://bgo40eobxncck" path="res://Materials/Metals/SheetMetal002_2K-PNG_NormalDX.png" id="4_ckhwv"]
+[ext_resource type="Texture2D" uid="uid://46ikhsta3bh3" path="res://Materials/Metals/SheetMetal002_2K-PNG_Roughness.png" id="5_pvv7e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ib8v"]
+albedo_color = Color(18.892, 15.899, 0, 1)
+metallic = 1.0
+metallic_specular = 0.0
+emission_enabled = true
+emission = Color(16.752, 14.097, 0, 1)
+emission_energy_multiplier = 16.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vpwe"]
+albedo_texture = ExtResource("1_4demt")
+metallic = 1.0
+metallic_texture = ExtResource("3_t55aj")
+roughness_texture = ExtResource("5_pvv7e")
+normal_enabled = true
+normal_texture = ExtResource("4_ckhwv")
+bent_normal_enabled = true
+bent_normal_texture = ExtResource("2_plb25")
+uv1_scale = Vector3(3, 3, 3)
+uv1_triplanar = true
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gnffl"]
+radius = 0.93581355
+
+[node name="Dog Hoop" type="CSGCombiner3D" unique_id=716668934]
+transform = Transform3D(0.03501232, -0.020211173, -0.108530946, 0, 0.9997955, -0.0021966794, 0.9993869, 0.0007080742, 0.003802252, 0, 0, 0)
+use_collision = true
+script = ExtResource("1_plb25")
+
+[node name="Hoop 3" type="CSGTorus3D" parent="." unique_id=1651760621]
+transform = Transform3D(0.003872565, -0.042198814, 0.9416983, 0.98950654, 0.009448988, -0.0031465497, -0.10217932, 7.620185, 0.44233757, -1.2936584, 3.9107723, 1.932188)
+inner_radius = 1.3374661
+outer_radius = 1.3032113
+material = SubResource("StandardMaterial3D_1ib8v")
+
+[node name="Hoop 3 Base" type="CSGPolygon3D" parent="." unique_id=223442588]
+transform = Transform3D(0.9970801, 3.0158345e-10, -0.003807183, 0.00154431, 2.2506468, 0.0010053451, 0.70287645, -0.41912663, 0.45757216, -1.669348, -1.7884176, 2.8622408)
+polygon = PackedVector2Array(-0.0049648285, 0.71839094, 0.24075127, 1.055474, 0.24781418, 1.5513496, -0.5230992, 2.0708656, 0.37211418, 1.8992145, 1.2371103, 2.0594053, 0.52661896, 1.5702382, 0.53941154, 1.0734906, 0.81825256, 0.69630444)
+material = SubResource("StandardMaterial3D_5vpwe")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=653124775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2013328, 2.5800173, -6.1168976e-08)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=40440210]
+transform = Transform3D(0.99999857, 1.4551915e-09, 5.355105e-09, -1.1059456e-09, 0.99999857, -6.441496e-10, 4.172325e-07, -9.289943e-08, 0.99999803, -0.09283902, 0.04246916, 2.4753473)
+visible = false
+shape = SubResource("SphereShape3D_gnffl")
+debug_color = Color(0.99756485, 0, 0.17317176, 0.41960785)

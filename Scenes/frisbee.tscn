@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cegojvxdk28ex"]
+
+[ext_resource type="Script" uid="uid://c53k8otscie3r" path="res://Scripts/frisbee.gd" id="1_22iuq"]
+[ext_resource type="Texture2D" uid="uid://b4tr1o33mvy1g" path="res://Materials/Plastic/orbed-plastic-bl/orbed-plastic_albedo.png" id="1_xexsw"]
+[ext_resource type="Texture2D" uid="uid://kujiy2v5hka8" path="res://Materials/Plastic/orbed-plastic-bl/orbed-plastic_height.png" id="2_22iuq"]
+[ext_resource type="Texture2D" uid="uid://morql13h7cac" path="res://Materials/Plastic/orbed-plastic-bl/orbed-plastic_metallic.png" id="3_7fuqu"]
+[ext_resource type="Texture2D" uid="uid://lsll60suthlx" path="res://Materials/Plastic/orbed-plastic-bl/orbed-plastic_normal-ogl.png" id="4_3526p"]
+[ext_resource type="Texture2D" uid="uid://btlwi84qtx4vq" path="res://Materials/Plastic/orbed-plastic-bl/orbed-plastic_roughness.png" id="5_1str8"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_sq2hu"]
+top_radius = 0.2
+bottom_radius = 0.2
+height = 0.03
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_575yx"]
+albedo_texture = ExtResource("1_xexsw")
+metallic = 1.0
+metallic_texture = ExtResource("3_7fuqu")
+roughness_texture = ExtResource("5_1str8")
+normal_enabled = true
+normal_texture = ExtResource("4_3526p")
+heightmap_enabled = true
+heightmap_texture = ExtResource("2_22iuq")
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_gnffl"]
+height = 0.03
+radius = 0.22167969
+
+[node name="Frisbee" type="RigidBody3D" unique_id=1905490969]
+script = ExtResource("1_22iuq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2079759199]
+mesh = SubResource("CylinderMesh_sq2hu")
+surface_material_override/0 = SubResource("StandardMaterial3D_575yx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1383044982]
+shape = SubResource("CylinderShape3D_gnffl")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1101300829]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1826728502]
+shape = SubResource("CylinderShape3D_gnffl")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
