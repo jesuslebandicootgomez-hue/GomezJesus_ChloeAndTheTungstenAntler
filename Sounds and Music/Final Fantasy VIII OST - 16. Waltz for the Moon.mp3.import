@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ckv5io2t4cplv"
+path="res://.godot/imported/Final Fantasy VIII OST - 16. Waltz for the Moon.mp3-1a75f6e008920fc7a932798533b04944.mp3str"
+
+[deps]
+
+source_file="res://Sounds and Music/Final Fantasy VIII OST - 16. Waltz for the Moon.mp3"
+dest_files=["res://.godot/imported/Final Fantasy VIII OST - 16. Waltz for the Moon.mp3-1a75f6e008920fc7a932798533b04944.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

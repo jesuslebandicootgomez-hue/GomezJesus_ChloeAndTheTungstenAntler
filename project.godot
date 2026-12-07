@@ -32,6 +32,7 @@ folder_colors={
 "res://Materials/Grass/Unused Assets/": "purple",
 "res://Scenes/": "red",
 "res://Scripts/": "yellow",
+"res://Sounds and Music/": "teal",
 "res://add-ons/": "pink"
 }
 

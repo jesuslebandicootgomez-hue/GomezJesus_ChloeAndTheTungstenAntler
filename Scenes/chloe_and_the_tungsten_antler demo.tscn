@@ -303,6 +303,43 @@ size = Vector3(1, 0.39468384, 0.6088867)
 
 [node name="Chloe and the Tungsten Antler" type="Node3D" unique_id=94607466]
 
+[node name="Labels" type="Node" parent="." unique_id=1282346259]
+
+[node name="Dog Tower_End Point" type="Label3D" parent="Labels" unique_id=1613796959]
+transform = Transform3D(-0.5706493, 0, 0.8211939, 0, 1, 0, -0.8211939, 0, -0.5706493, -23.854523, 8.788604, 21.145687)
+pixel_size = 0.01
+text = "Tungsten Antler Shrine
+
+END POINT"
+
+[node name="Command Center Travel" type="Label3D" parent="Labels" unique_id=1402257170]
+transform = Transform3D(-0.31768596, 0, 0.94819593, 0, 1, 0, -0.94819593, 0, -0.31768596, -26.34844, 11.742766, 26.981482)
+pixel_size = 0.01
+text = "Command Center
+(Future World Teleporter)
+"
+
+[node name="Short Dog Hoop" type="Label3D" parent="Labels" unique_id=1908270690]
+transform = Transform3D(0.04596332, 0, -0.99894315, 0, 1, 0, 0.99894315, 0, 0.04596332, 28.63185, 4.814529, 6.551943)
+pixel_size = 0.01
+text = "Future Mechanic Placeholder
+(Dog Hoop Puzzle)"
+
+[node name="Dog Statue" type="Label3D" parent="Labels" unique_id=770785316]
+transform = Transform3D(-0.9998943, 0, -0.014537662, 0, 1, 0, 0.014537662, 0, -0.9998943, -11.157182, 2.9768598, 21.984364)
+pixel_size = 0.01
+text = "Future NPC Interaction"
+
+[node name="Housing Community" type="Label3D" parent="Labels" unique_id=1855233140]
+transform = Transform3D(-0.99937886, 0, -0.03524083, 0, 1, 0, 0.03524083, 0, -0.99937886, 9.9509115, 11.650201, 90.327545)
+pixel_size = 0.2
+text = "Future NPC Hub"
+
+[node name="Future Ball Pit Puzzle" type="Label3D" parent="Labels" unique_id=949492384]
+transform = Transform3D(0.6358285, 0, -0.7718304, 0, 1, 0, 0.7718304, 0, 0.6358285, 25.616695, 3.3384073, -25.704456)
+pixel_size = 0.01
+text = "Future Ball Pit Puzzle for Tunnel Crawl"
+
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=481089855]
 script = ExtResource("1_y0kwp")
 
