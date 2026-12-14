@@ -9,6 +9,7 @@ func teleport_player(body):
 
 func _on_body_entered(body):
 	if body.name == "Chloe":
+		$TeleportSound.play()
 		$FireworksAndConfetti.play()
 		teleport_player(body)
 		

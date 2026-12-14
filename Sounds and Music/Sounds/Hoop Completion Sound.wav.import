@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://vf1mv2ga2m4n"
+path="res://.godot/imported/Hoop Completion Sound.wav-9317b44ece2b5b12aceaea16e270797f.sample"
+
+[deps]
+
+source_file="res://Sounds and Music/Sounds/Hoop Completion Sound.wav"
+dest_files=["res://.godot/imported/Hoop Completion Sound.wav-9317b44ece2b5b12aceaea16e270797f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

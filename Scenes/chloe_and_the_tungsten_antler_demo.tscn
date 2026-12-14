@@ -51,6 +51,7 @@
 [ext_resource type="PackedScene" uid="uid://bkdl5pb1e3igu" path="res://Game Meshes/Building Materials/pillar_2.tscn" id="49_7aedu"]
 [ext_resource type="Script" uid="uid://djhbej7cg6lp8" path="res://Scripts/portal_1a.gd" id="50_b18wl"]
 [ext_resource type="PackedScene" uid="uid://dry6ftittqns3" path="res://Scenes/FireworksAndConfetti.tscn" id="51_js4s1"]
+[ext_resource type="AudioStream" uid="uid://dhodancthqrrv" path="res://Sounds and Music/Sounds/Teleport Sound.wav" id="52_1qkw1"]
 [ext_resource type="PackedScene" uid="uid://dfm8bf34x4vpt" path="res://Scenes/guide_spheres.tscn" id="52_nlu2h"]
 [ext_resource type="PackedScene" uid="uid://38slxemfa443" path="res://addons/kominka_modular_home/demo/Exterior.tscn" id="53_c05md"]
 [ext_resource type="AudioStream" uid="uid://ckv5io2t4cplv" path="res://Sounds and Music/FF8_Waltz for the Moon.mp3" id="54_usqa8"]
@@ -774,6 +775,10 @@ debug_color = Color(0.99607843, 0.43529412, 0.3529412, 0.8117647)
 
 [node name="FireworksAndConfetti" parent="Portal 1a" unique_id=1738904907 instance=ExtResource("51_js4s1")]
 transform = Transform3D(-0.47315335, -0.15810907, -0.032035366, -0.025418809, 0.0483753, -0.019158367, 0.03437107, -0.0007454263, -0.49851295, -1.1969144, 0.21244189, 0.74105316)
+
+[node name="TeleportSound" type="AudioStreamPlayer3D" parent="Portal 1a" unique_id=1541727742]
+stream = ExtResource("52_1qkw1")
+volume_db = 10.279
 
 [node name="Portal 1b" type="Area3D" parent="." unique_id=1368668968]
 transform = Transform3D(-0.85629946, 0, -0.5164797, 0, 1, 0, 0.5164797, 0, -0.85629946, -28.470276, 7.875655, 28.581144)

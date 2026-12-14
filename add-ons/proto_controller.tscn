@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ihfg2rofsuk8" path="res://Scripts/proto_controller.gd" id="1_7hdgo"]
 [ext_resource type="PackedScene" uid="uid://bkg7fng8lw1en" path="res://Scenes/chloe_character.tscn" id="2_e5ivc"]
+[ext_resource type="AudioStream" uid="uid://5mspnhocdjge" path="res://Sounds and Music/Sounds/Frisbee Throw.wav" id="3_6be4u"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iof21"]
 radius = 0.4013672
@@ -29,3 +30,6 @@ transform = Transform3D(1, 0, 0, 0, 0.58989185, 0, 0, 0, 1, 0, 1.2976251, 0)
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1235716614]
 transform = Transform3D(1, 0, 0, 0, 1.6039995, 0.54861355, 0, -0.32362267, 0.94618624, -0.063, 2, 4)
 fov = 54.734943
+
+[node name="FrisbeeThrowSound" type="AudioStreamPlayer3D" parent="." unique_id=1078309974]
+stream = ExtResource("3_6be4u")

@@ -9,6 +9,7 @@ var has_frisbee = false
 
 @onready var frisbee = $"../Frisbee"
 @onready var dog_statue = $"../Dog Statue"
+@onready var frisbee_throw_sound = $FrisbeeThrowSound
 
 ##Reticle Association
 @onready var reticle_manager = $"..//CanvasLayer"
@@ -224,6 +225,8 @@ func throw_frisbee():
 		return
 	
 	has_frisbee = false
+	
+	frisbee_throw_sound.play()
 	
 	reticle_manager.show_paw()
 	
