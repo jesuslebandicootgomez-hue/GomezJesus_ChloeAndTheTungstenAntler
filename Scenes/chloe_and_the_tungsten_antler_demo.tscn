@@ -1,61 +1,68 @@
 [gd_scene format=3 uid="uid://bclujejruiy2g"]
 
-[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://add-ons/proto_controller.tscn" id="1_2u7jo"]
-[ext_resource type="Texture2D" uid="uid://b4fu2t58jtc18" path="res://addons/Paw Print Reticle.png" id="1_28efu"]
-[ext_resource type="Texture2D" uid="uid://cj3vwc2gliloc" path="res://industrial_sunset_02_puresky_4k.exr" id="1_hxvpo"]
-[ext_resource type="Script" uid="uid://63hp6lstoefw" path="res://Scripts/ReticleManager.gd" id="1_y0kwp"]
-[ext_resource type="Texture2D" uid="uid://b2d3gda171tot" path="res://Materials/Grass/Grass002_2K-PNG_Color.png" id="2_1ib8v"]
-[ext_resource type="Script" uid="uid://grua08i2v1gx" path="res://Scripts/jump_boost collision.gd" id="2_gep1l"]
-[ext_resource type="Script" uid="uid://djhbej7cg6lp8" path="res://Scripts/portal_1a.gd" id="2_i4x5e"]
-[ext_resource type="Texture2D" uid="uid://km10lhpjnneo" path="res://addons/Frisbee Reticle.png" id="2_y0kwp"]
-[ext_resource type="Texture2D" uid="uid://1an585bpymi1" path="res://Materials/Grass/Grass002_2K-PNG_Roughness.png" id="3_5vpwe"]
-[ext_resource type="PackedScene" uid="uid://cegojvxdk28ex" path="res://Scenes/frisbee.tscn" id="3_28efu"]
-[ext_resource type="Texture2D" uid="uid://6wv8e3nhep62" path="res://Materials/Grass/Grass002_2K-PNG_NormalGL.png" id="3_wylfm"]
-[ext_resource type="Texture2D" uid="uid://dr5psguiw5fv3" path="res://Materials/Concrete/Precast Concrete 1/Ambient.png" id="4_acxnp"]
-[ext_resource type="Texture2D" uid="uid://dxwxpavihedtm" path="res://Materials/Grass/Grass002_2K-PNG_Displacement.png" id="4_t7ull"]
-[ext_resource type="Texture2D" uid="uid://inwavcfd7f35" path="res://Materials/Grass/Grass002_2K-PNG_NormalDX.png" id="5_8irwd"]
-[ext_resource type="Texture2D" uid="uid://c4ggdp0kg5wjk" path="res://Materials/Grass/simplegrasstextured/textures/grassbushcc008.png" id="5_hxvpo"]
-[ext_resource type="Texture2D" uid="uid://dqr7uibfop2s1" path="res://Materials/Concrete/Precast Concrete 1/Normals Bent Map.png" id="5_xq0nm"]
-[ext_resource type="Texture2D" uid="uid://tr562l8q6j4n" path="res://Materials/Concrete/Precast Concrete 1/Metallic.png" id="6_2eoxh"]
-[ext_resource type="Texture2D" uid="uid://cwf3540hats8" path="res://Materials/Concrete/Precast Concrete 1/Normals Map.png" id="7_ydago"]
-[ext_resource type="Texture2D" uid="uid://dnlgibrbep47f" path="res://Materials/Concrete/Precast Concrete 1/Roughness.png" id="8_tr7f4"]
-[ext_resource type="Texture2D" uid="uid://dafh3eg1ov5cy" path="res://Materials/Concrete/Precast Concrete 1/Displacment.png" id="9_87gid"]
-[ext_resource type="Texture2D" uid="uid://bv70s24wnwh8c" path="res://Materials/Dirty Concrete/Albedo.png" id="11_qxnjp"]
-[ext_resource type="Texture2D" uid="uid://dnssyxynygc40" path="res://Materials/Dirty Concrete/Normal Bent Map.png" id="12_7qwjv"]
-[ext_resource type="Texture2D" uid="uid://c14db38h376yq" path="res://Materials/Wood/Animal Structures/Color.png" id="13_hstc3"]
-[ext_resource type="Texture2D" uid="uid://cy85pk5l73yed" path="res://Materials/Dirty Concrete/Metllic.png" id="13_ijkqd"]
-[ext_resource type="Texture2D" uid="uid://whhryi63ajm6" path="res://Materials/Wood/Animal Structures/Bent Normals Map.png" id="14_5dwly"]
-[ext_resource type="Texture2D" uid="uid://ddojm65xpanyh" path="res://Materials/Dirty Concrete/Normal Map.png" id="14_vbybg"]
-[ext_resource type="Texture2D" uid="uid://c8jj5ecosuob0" path="res://Materials/Dirty Concrete/Roughness.png" id="15_nwriy"]
-[ext_resource type="Texture2D" uid="uid://csgex5mobkibo" path="res://Materials/Wood/Animal Structures/Metallness.png" id="15_o0j6i"]
-[ext_resource type="Texture2D" uid="uid://bvd1mpvqe4qd8" path="res://Materials/Wood/Animal Structures/Normals Map.png" id="16_l2pge"]
-[ext_resource type="Texture2D" uid="uid://bclcls2a71yj2" path="res://Materials/Wood/Animal Structures/Roughness.png" id="17_yqr8s"]
-[ext_resource type="Texture2D" uid="uid://cn15sc1d8klqu" path="res://Materials/Concrete/Precast Concrete 2/Albedo.png" id="18_1udym"]
-[ext_resource type="Texture2D" uid="uid://ykpgfqe44lqd" path="res://Materials/Concrete/Precast Concrete 2/Normal Bent Map.png" id="19_oider"]
-[ext_resource type="Texture2D" uid="uid://dx1pyik3mg3kn" path="res://Materials/Concrete/Precast Concrete 2/Displacment.png" id="20_hxvpo"]
-[ext_resource type="Texture2D" uid="uid://emrqcgtc14ry" path="res://Materials/Concrete/Precast Concrete 2/Normal Map.png" id="21_3lh5x"]
-[ext_resource type="Texture2D" uid="uid://dy5weyyt61768" path="res://Materials/Concrete/Precast Concrete 2/Roughness.png" id="22_28efu"]
-[ext_resource type="Texture2D" uid="uid://vokcmg05pk55" path="res://Materials/Agility Training/Rubber003_2K-PNG_Color.png" id="23_y0kwp"]
-[ext_resource type="Texture2D" uid="uid://btsppxutdfamo" path="res://Materials/Agility Training/Rubber003_2K-PNG_NormalGL.png" id="24_7y8ny"]
-[ext_resource type="Texture2D" uid="uid://cb74ukglcjjay" path="res://Materials/Agility Training/Rubber003_2K-PNG_Displacement.png" id="25_gqra8"]
-[ext_resource type="PackedScene" uid="uid://dqghqrcfxeuc" path="res://Scenes/DogHoopShort.tscn" id="26_oider"]
-[ext_resource type="Texture2D" uid="uid://chd4j6q4r4be7" path="res://Materials/Agility Training/Rubber003_2K-PNG_NormalDX.png" id="26_xubpi"]
-[ext_resource type="PackedScene" uid="uid://dijm78ad7rmh7" path="res://Scenes/DogHoop.tscn" id="27_hxvpo"]
-[ext_resource type="Texture2D" uid="uid://comj4ns4li2vx" path="res://Materials/Agility Training/Rubber003_2K-PNG_Roughness.png" id="27_jt8r6"]
-[ext_resource type="PackedScene" uid="uid://dry6ftittqns3" path="res://Scenes/FireworksAndConfetti.tscn" id="28_1udym"]
-[ext_resource type="Texture2D" uid="uid://d1dqcw7ga1gyd" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_Color.png" id="29_qqt8w"]
-[ext_resource type="Texture2D" uid="uid://buay82of6r2tx" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_NormalGL.png" id="30_sert4"]
-[ext_resource type="PackedScene" uid="uid://0ipqly6cgsol" path="res://Scenes/DogHoop2.tscn" id="31_7y8ny"]
-[ext_resource type="Texture2D" uid="uid://bai76j6m6gdcw" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_Displacement.png" id="31_gdwc7"]
-[ext_resource type="Texture2D" uid="uid://nnoymgv61mbb" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_NormalDX.png" id="32_eve3j"]
-[ext_resource type="Texture2D" uid="uid://184y5y7g8eee" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_Roughness.png" id="33_imnuq"]
-[ext_resource type="PackedScene" uid="uid://bkdl5pb1e3igu" path="res://Game Meshes/Building Materials/pillar_2.tscn" id="40_t7ull"]
-[ext_resource type="PackedScene" uid="uid://c2i6uvutn0pa3" path="res://Game Meshes/Props/Chloe Character.glb" id="47_oider"]
-[ext_resource type="PackedScene" uid="uid://dfm8bf34x4vpt" path="res://Scenes/guide_spheres.tscn" id="48_oider"]
-[ext_resource type="PackedScene" uid="uid://38slxemfa443" path="res://addons/kominka_modular_home/demo/Exterior.tscn" id="50_3lh5x"]
+[ext_resource type="Script" uid="uid://63hp6lstoefw" path="res://Scripts/ReticleManager.gd" id="1_5gtoa"]
+[ext_resource type="Texture2D" uid="uid://b4fu2t58jtc18" path="res://addons/Paw Print Reticle.png" id="2_usqa8"]
+[ext_resource type="Texture2D" uid="uid://km10lhpjnneo" path="res://addons/Frisbee Reticle.png" id="3_1qkw1"]
+[ext_resource type="Texture2D" uid="uid://cj3vwc2gliloc" path="res://industrial_sunset_02_puresky_4k.exr" id="4_ntp44"]
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://add-ons/proto_controller.tscn" id="5_3klfw"]
+[ext_resource type="PackedScene" uid="uid://cegojvxdk28ex" path="res://Scenes/frisbee.tscn" id="6_gsw27"]
+[ext_resource type="PackedScene" uid="uid://c2i6uvutn0pa3" path="res://Game Meshes/Props/Chloe Character.glb" id="7_ncbbd"]
+[ext_resource type="Texture2D" uid="uid://c4ggdp0kg5wjk" path="res://Materials/Grass/simplegrasstextured/textures/grassbushcc008.png" id="8_ljk2g"]
+[ext_resource type="Texture2D" uid="uid://b2d3gda171tot" path="res://Materials/Grass/Grass002_2K-PNG_Color.png" id="9_63rs3"]
+[ext_resource type="Texture2D" uid="uid://6wv8e3nhep62" path="res://Materials/Grass/Grass002_2K-PNG_NormalGL.png" id="10_rpacn"]
+[ext_resource type="Texture2D" uid="uid://dxwxpavihedtm" path="res://Materials/Grass/Grass002_2K-PNG_Displacement.png" id="11_sbq30"]
+[ext_resource type="Texture2D" uid="uid://inwavcfd7f35" path="res://Materials/Grass/Grass002_2K-PNG_NormalDX.png" id="12_g7nxg"]
+[ext_resource type="Texture2D" uid="uid://1an585bpymi1" path="res://Materials/Grass/Grass002_2K-PNG_Roughness.png" id="13_5qarl"]
+[ext_resource type="Texture2D" uid="uid://cn15sc1d8klqu" path="res://Materials/Concrete/Precast Concrete 2/Albedo.png" id="14_jxmnp"]
+[ext_resource type="Texture2D" uid="uid://ykpgfqe44lqd" path="res://Materials/Concrete/Precast Concrete 2/Normal Bent Map.png" id="15_xsppi"]
+[ext_resource type="Texture2D" uid="uid://dx1pyik3mg3kn" path="res://Materials/Concrete/Precast Concrete 2/Displacment.png" id="16_r53i0"]
+[ext_resource type="Texture2D" uid="uid://emrqcgtc14ry" path="res://Materials/Concrete/Precast Concrete 2/Normal Map.png" id="17_7nmc7"]
+[ext_resource type="Texture2D" uid="uid://dy5weyyt61768" path="res://Materials/Concrete/Precast Concrete 2/Roughness.png" id="18_5bx15"]
+[ext_resource type="Texture2D" uid="uid://dr5psguiw5fv3" path="res://Materials/Concrete/Precast Concrete 1/Ambient.png" id="19_ogemw"]
+[ext_resource type="Texture2D" uid="uid://dqr7uibfop2s1" path="res://Materials/Concrete/Precast Concrete 1/Normals Bent Map.png" id="20_yys52"]
+[ext_resource type="Texture2D" uid="uid://tr562l8q6j4n" path="res://Materials/Concrete/Precast Concrete 1/Metallic.png" id="21_2fbwt"]
+[ext_resource type="Texture2D" uid="uid://cwf3540hats8" path="res://Materials/Concrete/Precast Concrete 1/Normals Map.png" id="22_3wlpr"]
+[ext_resource type="Texture2D" uid="uid://dnlgibrbep47f" path="res://Materials/Concrete/Precast Concrete 1/Roughness.png" id="23_ok0kt"]
+[ext_resource type="Texture2D" uid="uid://dafh3eg1ov5cy" path="res://Materials/Concrete/Precast Concrete 1/Displacment.png" id="24_ky67v"]
+[ext_resource type="Texture2D" uid="uid://c14db38h376yq" path="res://Materials/Wood/Animal Structures/Color.png" id="25_b21xx"]
+[ext_resource type="Texture2D" uid="uid://whhryi63ajm6" path="res://Materials/Wood/Animal Structures/Bent Normals Map.png" id="26_fic54"]
+[ext_resource type="Texture2D" uid="uid://csgex5mobkibo" path="res://Materials/Wood/Animal Structures/Metallness.png" id="27_1dj3t"]
+[ext_resource type="Texture2D" uid="uid://bvd1mpvqe4qd8" path="res://Materials/Wood/Animal Structures/Normals Map.png" id="28_g7g0r"]
+[ext_resource type="Texture2D" uid="uid://bclcls2a71yj2" path="res://Materials/Wood/Animal Structures/Roughness.png" id="29_gwy21"]
+[ext_resource type="PackedScene" uid="uid://dqghqrcfxeuc" path="res://Scenes/DogHoopShort.tscn" id="30_pri2u"]
+[ext_resource type="PackedScene" uid="uid://0ipqly6cgsol" path="res://Scenes/DogHoop2.tscn" id="31_yw1gm"]
+[ext_resource type="PackedScene" uid="uid://dijm78ad7rmh7" path="res://Scenes/DogHoop.tscn" id="32_l6h6m"]
+[ext_resource type="Texture2D" uid="uid://vokcmg05pk55" path="res://Materials/Agility Training/Rubber003_2K-PNG_Color.png" id="33_fnood"]
+[ext_resource type="Texture2D" uid="uid://btsppxutdfamo" path="res://Materials/Agility Training/Rubber003_2K-PNG_NormalGL.png" id="34_a3cod"]
+[ext_resource type="Texture2D" uid="uid://cb74ukglcjjay" path="res://Materials/Agility Training/Rubber003_2K-PNG_Displacement.png" id="35_sp1yy"]
+[ext_resource type="Texture2D" uid="uid://chd4j6q4r4be7" path="res://Materials/Agility Training/Rubber003_2K-PNG_NormalDX.png" id="36_qkuqv"]
+[ext_resource type="Texture2D" uid="uid://comj4ns4li2vx" path="res://Materials/Agility Training/Rubber003_2K-PNG_Roughness.png" id="37_fcaed"]
+[ext_resource type="Script" uid="uid://grua08i2v1gx" path="res://Scripts/jump_boost collision.gd" id="38_66q8j"]
+[ext_resource type="Texture2D" uid="uid://d1dqcw7ga1gyd" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_Color.png" id="39_r8b3k"]
+[ext_resource type="Texture2D" uid="uid://buay82of6r2tx" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_NormalGL.png" id="40_rayqq"]
+[ext_resource type="Texture2D" uid="uid://bai76j6m6gdcw" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_Displacement.png" id="41_jyb7i"]
+[ext_resource type="Texture2D" uid="uid://nnoymgv61mbb" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_NormalDX.png" id="42_b21vi"]
+[ext_resource type="Texture2D" uid="uid://184y5y7g8eee" path="res://Materials/Wood/Building Materials/Wood085A_2K-PNG_Roughness.png" id="43_lt2tj"]
+[ext_resource type="Texture2D" uid="uid://bv70s24wnwh8c" path="res://Materials/Dirty Concrete/Albedo.png" id="44_qk8kt"]
+[ext_resource type="Texture2D" uid="uid://dnssyxynygc40" path="res://Materials/Dirty Concrete/Normal Bent Map.png" id="45_oj6fb"]
+[ext_resource type="Texture2D" uid="uid://cy85pk5l73yed" path="res://Materials/Dirty Concrete/Metllic.png" id="46_bsrl3"]
+[ext_resource type="Texture2D" uid="uid://ddojm65xpanyh" path="res://Materials/Dirty Concrete/Normal Map.png" id="47_ud5dg"]
+[ext_resource type="Texture2D" uid="uid://c8jj5ecosuob0" path="res://Materials/Dirty Concrete/Roughness.png" id="48_3dxn7"]
+[ext_resource type="PackedScene" uid="uid://bkdl5pb1e3igu" path="res://Game Meshes/Building Materials/pillar_2.tscn" id="49_7aedu"]
+[ext_resource type="Script" uid="uid://djhbej7cg6lp8" path="res://Scripts/portal_1a.gd" id="50_b18wl"]
+[ext_resource type="PackedScene" uid="uid://dry6ftittqns3" path="res://Scenes/FireworksAndConfetti.tscn" id="51_js4s1"]
+[ext_resource type="PackedScene" uid="uid://dfm8bf34x4vpt" path="res://Scenes/guide_spheres.tscn" id="52_nlu2h"]
+[ext_resource type="PackedScene" uid="uid://38slxemfa443" path="res://addons/kominka_modular_home/demo/Exterior.tscn" id="53_c05md"]
+[ext_resource type="AudioStream" uid="uid://ckv5io2t4cplv" path="res://Sounds and Music/FF8_Waltz for the Moon.mp3" id="54_usqa8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sq2hu"]
+transparency = 1
+emission_enabled = true
+emission = Color(0.04786612, 0.15602714, 0.36963135, 1)
+emission_energy_multiplier = 100.0
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_oider"]
-panorama = ExtResource("1_hxvpo")
+panorama = ExtResource("4_ntp44")
 energy_multiplier = 0.25
 
 [sub_resource type="Sky" id="Sky_mo21h"]
@@ -66,141 +73,141 @@ background_mode = 2
 sky = SubResource("Sky_mo21h")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3lh5x"]
-albedo_texture = ExtResource("5_hxvpo")
+albedo_texture = ExtResource("8_ljk2g")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bmsdr"]
-albedo_texture = ExtResource("2_1ib8v")
+albedo_texture = ExtResource("9_63rs3")
 metallic_specular = 0.0
-metallic_texture = ExtResource("4_t7ull")
-roughness_texture = ExtResource("3_5vpwe")
+metallic_texture = ExtResource("11_sbq30")
+roughness_texture = ExtResource("13_5qarl")
 normal_enabled = true
-normal_texture = ExtResource("5_8irwd")
+normal_texture = ExtResource("12_g7nxg")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("3_wylfm")
+bent_normal_texture = ExtResource("10_rpacn")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_28efu"]
-albedo_texture = ExtResource("5_hxvpo")
+albedo_texture = ExtResource("8_ljk2g")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vx71s"]
-albedo_texture = ExtResource("18_1udym")
-roughness_texture = ExtResource("22_28efu")
+albedo_texture = ExtResource("14_jxmnp")
+roughness_texture = ExtResource("18_5bx15")
 emission_enabled = true
 emission_energy_multiplier = 0.77
-emission_texture = ExtResource("20_hxvpo")
+emission_texture = ExtResource("16_r53i0")
 normal_enabled = true
-normal_texture = ExtResource("21_3lh5x")
+normal_texture = ExtResource("17_7nmc7")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("19_oider")
+bent_normal_texture = ExtResource("15_xsppi")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xjtvv"]
 albedo_color = Color(0.5411765, 0.5411765, 0.5411765, 1)
-albedo_texture = ExtResource("4_acxnp")
+albedo_texture = ExtResource("19_ogemw")
 metallic = 1.0
-metallic_texture = ExtResource("6_2eoxh")
-roughness_texture = ExtResource("8_tr7f4")
+metallic_texture = ExtResource("21_2fbwt")
+roughness_texture = ExtResource("23_ok0kt")
 normal_enabled = true
-normal_texture = ExtResource("7_ydago")
+normal_texture = ExtResource("22_3wlpr")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("5_xq0nm")
+bent_normal_texture = ExtResource("20_yys52")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vbybg"]
 albedo_color = Color(0.5411765, 0.5411765, 0.5411765, 1)
-albedo_texture = ExtResource("4_acxnp")
+albedo_texture = ExtResource("19_ogemw")
 metallic = 1.0
-metallic_texture = ExtResource("6_2eoxh")
-roughness_texture = ExtResource("8_tr7f4")
+metallic_texture = ExtResource("21_2fbwt")
+roughness_texture = ExtResource("23_ok0kt")
 normal_enabled = true
-normal_texture = ExtResource("7_ydago")
+normal_texture = ExtResource("22_3wlpr")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("5_xq0nm")
+bent_normal_texture = ExtResource("20_yys52")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1lw6t"]
 albedo_color = Color(0.54178685, 0.5417869, 0.54178685, 1)
-albedo_texture = ExtResource("4_acxnp")
+albedo_texture = ExtResource("19_ogemw")
 metallic = 1.0
-metallic_texture = ExtResource("6_2eoxh")
-roughness_texture = ExtResource("8_tr7f4")
+metallic_texture = ExtResource("21_2fbwt")
+roughness_texture = ExtResource("23_ok0kt")
 normal_enabled = true
-normal_texture = ExtResource("7_ydago")
+normal_texture = ExtResource("22_3wlpr")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("5_xq0nm")
+bent_normal_texture = ExtResource("20_yys52")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nwriy"]
 albedo_color = Color(0.5411765, 0.5411765, 0.5411765, 1)
-albedo_texture = ExtResource("4_acxnp")
+albedo_texture = ExtResource("19_ogemw")
 metallic = 1.0
-metallic_texture = ExtResource("9_87gid")
-roughness_texture = ExtResource("8_tr7f4")
+metallic_texture = ExtResource("24_ky67v")
+roughness_texture = ExtResource("23_ok0kt")
 normal_enabled = true
-normal_texture = ExtResource("7_ydago")
+normal_texture = ExtResource("22_3wlpr")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("5_xq0nm")
+bent_normal_texture = ExtResource("20_yys52")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x422u"]
 albedo_color = Color(0.53397334, 0.17765683, 0, 1)
-albedo_texture = ExtResource("13_hstc3")
+albedo_texture = ExtResource("25_b21xx")
 metallic = 1.0
-metallic_texture = ExtResource("15_o0j6i")
-roughness_texture = ExtResource("17_yqr8s")
+metallic_texture = ExtResource("27_1dj3t")
+roughness_texture = ExtResource("29_gwy21")
 normal_enabled = true
-normal_texture = ExtResource("16_l2pge")
+normal_texture = ExtResource("28_g7g0r")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("14_5dwly")
+bent_normal_texture = ExtResource("26_fic54")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gep1l"]
-albedo_texture = ExtResource("18_1udym")
+albedo_texture = ExtResource("14_jxmnp")
 metallic = 1.0
-metallic_texture = ExtResource("20_hxvpo")
-roughness_texture = ExtResource("22_28efu")
+metallic_texture = ExtResource("16_r53i0")
+roughness_texture = ExtResource("18_5bx15")
 normal_enabled = true
-normal_texture = ExtResource("21_3lh5x")
+normal_texture = ExtResource("17_7nmc7")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("19_oider")
+bent_normal_texture = ExtResource("15_xsppi")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhe5g"]
-albedo_texture = ExtResource("18_1udym")
+albedo_texture = ExtResource("14_jxmnp")
 metallic = 1.0
-metallic_texture = ExtResource("20_hxvpo")
-roughness_texture = ExtResource("22_28efu")
+metallic_texture = ExtResource("16_r53i0")
+roughness_texture = ExtResource("18_5bx15")
 normal_enabled = true
-normal_texture = ExtResource("21_3lh5x")
+normal_texture = ExtResource("17_7nmc7")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("19_oider")
+bent_normal_texture = ExtResource("15_xsppi")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4x5e"]
-albedo_texture = ExtResource("18_1udym")
+albedo_texture = ExtResource("14_jxmnp")
 metallic = 1.0
-metallic_texture = ExtResource("20_hxvpo")
-roughness_texture = ExtResource("22_28efu")
+metallic_texture = ExtResource("16_r53i0")
+roughness_texture = ExtResource("18_5bx15")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1e1wp"]
-albedo_texture = ExtResource("18_1udym")
+albedo_texture = ExtResource("14_jxmnp")
 metallic = 1.0
-metallic_texture = ExtResource("20_hxvpo")
-roughness_texture = ExtResource("22_28efu")
+metallic_texture = ExtResource("16_r53i0")
+roughness_texture = ExtResource("18_5bx15")
 normal_enabled = true
-normal_texture = ExtResource("21_3lh5x")
+normal_texture = ExtResource("17_7nmc7")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("19_oider")
+bent_normal_texture = ExtResource("15_xsppi")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rdv7l"]
-albedo_texture = ExtResource("23_y0kwp")
+albedo_texture = ExtResource("33_fnood")
 metallic = 1.0
-metallic_texture = ExtResource("25_gqra8")
-roughness_texture = ExtResource("27_jt8r6")
+metallic_texture = ExtResource("35_sp1yy")
+roughness_texture = ExtResource("37_fcaed")
 normal_enabled = true
-normal_texture = ExtResource("26_xubpi")
+normal_texture = ExtResource("36_qkuqv")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("24_7y8ny")
+bent_normal_texture = ExtResource("34_a3cod")
 uv1_triplanar = true
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_sq2hu"]
@@ -209,30 +216,30 @@ radius = 2.5634766
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tvoqa"]
 albedo_color = Color(1, 0.85802084, 0.70120543, 1)
-albedo_texture = ExtResource("13_hstc3")
+albedo_texture = ExtResource("25_b21xx")
 metallic = 0.54
 metallic_specular = 0.0
-metallic_texture = ExtResource("15_o0j6i")
-roughness_texture = ExtResource("17_yqr8s")
+metallic_texture = ExtResource("27_1dj3t")
+roughness_texture = ExtResource("29_gwy21")
 emission = Color(5.7756904e-07, 0.88829005, 0.8914602, 1)
 emission_energy_multiplier = 0.53
 normal_enabled = true
-normal_texture = ExtResource("16_l2pge")
+normal_texture = ExtResource("28_g7g0r")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("14_5dwly")
+bent_normal_texture = ExtResource("26_fic54")
 clearcoat = 0.22
 clearcoat_roughness = 0.28
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_140vh"]
-albedo_texture = ExtResource("29_qqt8w")
+albedo_texture = ExtResource("39_r8b3k")
 metallic = 1.0
-metallic_texture = ExtResource("31_gdwc7")
-roughness_texture = ExtResource("33_imnuq")
+metallic_texture = ExtResource("41_jyb7i")
+roughness_texture = ExtResource("43_lt2tj")
 normal_enabled = true
-normal_texture = ExtResource("32_eve3j")
+normal_texture = ExtResource("42_b21vi")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("30_sert4")
+bent_normal_texture = ExtResource("40_rayqq")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_acxnp"]
 albedo_color = Color(1.1008143, 0.4649607, 0.069700345, 1)
@@ -241,58 +248,58 @@ metallic_specular = 0.72
 roughness = 0.72
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7lwi7"]
-albedo_texture = ExtResource("29_qqt8w")
+albedo_texture = ExtResource("39_r8b3k")
 metallic = 1.0
-metallic_texture = ExtResource("31_gdwc7")
-roughness_texture = ExtResource("33_imnuq")
+metallic_texture = ExtResource("41_jyb7i")
+roughness_texture = ExtResource("43_lt2tj")
 normal_enabled = true
-normal_texture = ExtResource("32_eve3j")
+normal_texture = ExtResource("42_b21vi")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("30_sert4")
+bent_normal_texture = ExtResource("40_rayqq")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2eoxh"]
-albedo_texture = ExtResource("11_qxnjp")
+albedo_texture = ExtResource("44_qk8kt")
 metallic = 1.0
-metallic_texture = ExtResource("13_ijkqd")
-roughness_texture = ExtResource("15_nwriy")
+metallic_texture = ExtResource("46_bsrl3")
+roughness_texture = ExtResource("48_3dxn7")
 normal_enabled = true
-normal_texture = ExtResource("14_vbybg")
+normal_texture = ExtResource("47_ud5dg")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("12_7qwjv")
+bent_normal_texture = ExtResource("45_oj6fb")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0gb7u"]
-albedo_texture = ExtResource("11_qxnjp")
+albedo_texture = ExtResource("44_qk8kt")
 metallic = 1.0
-metallic_texture = ExtResource("13_ijkqd")
+metallic_texture = ExtResource("46_bsrl3")
 roughness = 0.5
-roughness_texture = ExtResource("15_nwriy")
+roughness_texture = ExtResource("48_3dxn7")
 normal_enabled = true
-normal_texture = ExtResource("14_vbybg")
+normal_texture = ExtResource("47_ud5dg")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("12_7qwjv")
+bent_normal_texture = ExtResource("45_oj6fb")
 ao_enabled = true
 ao_light_affect = 1.0
-ao_texture = ExtResource("11_qxnjp")
+ao_texture = ExtResource("44_qk8kt")
 ao_on_uv2 = true
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xq0nm"]
-albedo_texture = ExtResource("11_qxnjp")
+albedo_texture = ExtResource("44_qk8kt")
 metallic = 1.0
-metallic_texture = ExtResource("13_ijkqd")
-roughness_texture = ExtResource("15_nwriy")
+metallic_texture = ExtResource("46_bsrl3")
+roughness_texture = ExtResource("48_3dxn7")
 normal_enabled = true
-normal_texture = ExtResource("14_vbybg")
+normal_texture = ExtResource("47_ud5dg")
 bent_normal_enabled = true
-bent_normal_texture = ExtResource("12_7qwjv")
+bent_normal_texture = ExtResource("45_oj6fb")
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p6pl1"]
-albedo_texture = ExtResource("11_qxnjp")
+albedo_texture = ExtResource("44_qk8kt")
 metallic = 1.0
-metallic_texture = ExtResource("13_ijkqd")
-roughness_texture = ExtResource("15_nwriy")
+metallic_texture = ExtResource("46_bsrl3")
+roughness_texture = ExtResource("48_3dxn7")
 uv1_triplanar = true
 
 [sub_resource type="BoxMesh" id="BoxMesh_sq2hu"]
@@ -341,7 +348,7 @@ pixel_size = 0.01
 text = "Future Ball Pit Puzzle for Tunnel Crawl"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=481089855]
-script = ExtResource("1_y0kwp")
+script = ExtResource("1_5gtoa")
 
 [node name="PawReticle" type="TextureRect" parent="CanvasLayer" unique_id=907815093]
 anchors_preset = 8
@@ -357,7 +364,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.025, 0.025)
 offset_transform_enabled = true
-texture = ExtResource("1_28efu")
+texture = ExtResource("2_usqa8")
 stretch_mode = 3
 
 [node name="FrisbeeReticle" type="TextureRect" parent="CanvasLayer" unique_id=481634350]
@@ -374,8 +381,24 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.02, 0.02)
 offset_transform_enabled = true
-texture = ExtResource("2_y0kwp")
+texture = ExtResource("3_1qkw1")
 stretch_mode = 3
+
+[node name="Training Barrier" type="Node3D" parent="." unique_id=1634408819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8420343, 2.7798033, 29.020788)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Training Barrier" unique_id=1174150984]
+transform = Transform3D(0.99998987, -0.0041054394, 0.0018502403, 0.0041098576, 0.99998873, -0.0023943637, -0.0018404053, 0.0024019317, 0.99999547, -1.8762207, -0.13885498, 2.96953)
+use_collision = true
+size = Vector3(4.7524414, 3.9605713, 2.1071472)
+material = SubResource("StandardMaterial3D_sq2hu")
+
+[node name="Label3D" type="Label3D" parent="Training Barrier" unique_id=1230182304]
+transform = Transform3D(-0.6073001, 0, 0.79447246, 0, 1, 0, -0.79447246, 0, -0.6073001, 1.4373447, 0.49979877, 1.4575113)
+modulate = Color(0.0014969878, 0.017838757, 0.02479127, 1)
+outline_modulate = Color(0.9713115, 0.7999552, 0.2679765, 1)
+text = "Complete Frisbee Training
+To Access Tower"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=91261698]
 environment = SubResource("Environment_13qfw")
@@ -396,15 +419,15 @@ shadow_enabled = true
 shadow_opacity = 0.46
 shadow_blur = 1.25
 
-[node name="Chloe" parent="." unique_id=251926979 instance=ExtResource("1_2u7jo")]
+[node name="Chloe" parent="." unique_id=251926979 instance=ExtResource("5_3klfw")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 10.234574, 3.9024215, -8.598309)
 jump_velocity = 5.0
 
-[node name="Frisbee" parent="." unique_id=1905490969 groups=["frisbee"] instance=ExtResource("3_28efu")]
+[node name="Frisbee" parent="." unique_id=1905490969 groups=["frisbee"] instance=ExtResource("6_gsw27")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.751531, 1.9360154, 20.632633)
 continuous_cd = true
 
-[node name="Dog Statue" parent="." unique_id=517060150 instance=ExtResource("47_oider")]
+[node name="Dog Statue" parent="." unique_id=517060150 instance=ExtResource("7_ncbbd")]
 transform = Transform3D(-0.33183995, 0, -0.94333565, 0, 1, 0, 0.94333565, 0, -0.33183995, -10.849236, 0.5916271, 21.213917)
 
 [node name="Dog Park" type="CSGCombiner3D" parent="." unique_id=1583441680]
@@ -577,13 +600,13 @@ operation = 2
 radius = 1.3793945
 height = 9.218872
 
-[node name="Dog Hoop Short" parent="." unique_id=1405767627 instance=ExtResource("26_oider")]
+[node name="Dog Hoop Short" parent="." unique_id=1405767627 instance=ExtResource("30_pri2u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16134977, 6.608901)
 
-[node name="Dog Hoop 2" parent="." unique_id=741371723 instance=ExtResource("31_7y8ny")]
+[node name="Dog Hoop 2" parent="." unique_id=741371723 instance=ExtResource("31_yw1gm")]
 transform = Transform3D(0.03501232, -0.020211173, -0.108530946, 0, 0.9997955, -0.0021966794, 0.9993869, 0.0007080742, 0.003802252, 28.693897, 0.7645997, -0.21068642)
 
-[node name="Dog Hoop" parent="." unique_id=2102212633 instance=ExtResource("27_hxvpo")]
+[node name="Dog Hoop" parent="." unique_id=2102212633 instance=ExtResource("32_l6h6m")]
 transform = Transform3D(0.035012316, -0.020211171, -0.108530946, 0, 0.9997955, -0.0021966791, 0.9993869, 0.0007080741, 0.003802251, 29.100307, 0.5694163, 12.241419)
 
 [node name="Agility Training" type="CSGCombiner3D" parent="." unique_id=257840637]
@@ -626,7 +649,7 @@ material = SubResource("StandardMaterial3D_rdv7l")
 
 [node name="Jump Boost Area" type="Area3D" parent="." unique_id=265488280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.534023, 2.6781394, 8.093537)
-script = ExtResource("2_gep1l")
+script = ExtResource("38_66q8j")
 
 [node name="Jump Boost Collider" type="CollisionShape3D" parent="Jump Boost Area" unique_id=1174216506]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5260229, -1.7830732, 0.72911453)
@@ -718,24 +741,24 @@ transform = Transform3D(5.928563, 0, 0, 0, 1, 0, 0, 0, 7.67823, -26.733143, 7.34
 size = Vector3(1.3994141, 1, 1)
 material = SubResource("StandardMaterial3D_p6pl1")
 
-[node name="pillar2" parent="Tower" unique_id=700645648 instance=ExtResource("40_t7ull")]
+[node name="pillar2" parent="Tower" unique_id=700645648 instance=ExtResource("49_7aedu")]
 transform = Transform3D(1, 0, 0, 0, 1.5790548, 0, 0, 0, 1, -30.10653, 0.57551146, 30.036379)
 
-[node name="pillar3" parent="Tower" unique_id=818054965 instance=ExtResource("40_t7ull")]
+[node name="pillar3" parent="Tower" unique_id=818054965 instance=ExtResource("49_7aedu")]
 transform = Transform3D(0.63937056, 0, 0, 0, 1.1916448, 0, 0, 0, 0.6919223, -20.039104, 0.57551146, 24.586023)
 
-[node name="pillar4" parent="Tower" unique_id=1851912577 instance=ExtResource("40_t7ull")]
+[node name="pillar4" parent="Tower" unique_id=1851912577 instance=ExtResource("49_7aedu")]
 transform = Transform3D(1, 0, 0, 0, 1.5790548, 0, 0, 0, 1, -23.384584, 0.57551146, 30.039984)
 
-[node name="pillar5" parent="Tower" unique_id=41124679 instance=ExtResource("40_t7ull")]
+[node name="pillar5" parent="Tower" unique_id=41124679 instance=ExtResource("49_7aedu")]
 transform = Transform3D(1, 0, 0, 0, 1.5790548, 0, 0, 0, 1, -30.10653, 0.57551146, 23.919775)
 
-[node name="pillar6" parent="Tower" unique_id=1078233715 instance=ExtResource("40_t7ull")]
+[node name="pillar6" parent="Tower" unique_id=1078233715 instance=ExtResource("49_7aedu")]
 transform = Transform3D(1, 0, 0, 0, 1.5790548, 0, 0, 0, 1, -23.367771, 0.57551146, 23.901566)
 
 [node name="Portal 1a" type="Area3D" parent="." unique_id=691313991 node_paths=PackedStringArray("connect_portal_1a")]
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.6659378, 28.574104, 3.2572186, 10.720615)
-script = ExtResource("2_i4x5e")
+script = ExtResource("50_b18wl")
 connect_portal_1a = NodePath("../Portal 1b")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Portal 1a" unique_id=2083075790]
@@ -749,7 +772,7 @@ visible = false
 shape = SubResource("BoxShape3D_gnffl")
 debug_color = Color(0.99607843, 0.43529412, 0.3529412, 0.8117647)
 
-[node name="FireworksAndConfetti" parent="Portal 1a" unique_id=1738904907 instance=ExtResource("28_1udym")]
+[node name="FireworksAndConfetti" parent="Portal 1a" unique_id=1738904907 instance=ExtResource("51_js4s1")]
 transform = Transform3D(-0.47315335, -0.15810907, -0.032035366, -0.025418809, 0.0483753, -0.019158367, 0.03437107, -0.0007454263, -0.49851295, -1.1969144, 0.21244189, 0.74105316)
 
 [node name="Portal 1b" type="Area3D" parent="." unique_id=1368668968]
@@ -765,151 +788,157 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22651672, 0.19555664)
 shape = SubResource("BoxShape3D_gnffl")
 debug_color = Color(0.99607843, 0.43529412, 0.3529412, 0.8117647)
 
-[node name="Guide Spheres" parent="." unique_id=613003707 instance=ExtResource("48_oider")]
+[node name="Guide Spheres" parent="." unique_id=613003707 instance=ExtResource("52_nlu2h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.607401, 0.6943029, 3.5377922)
 visible = false
 
 [node name="Housing Community" type="Node" parent="." unique_id=163832751]
 
-[node name="House" parent="Housing Community" unique_id=228406367 instance=ExtResource("50_3lh5x")]
+[node name="House" parent="Housing Community" unique_id=228406367 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, -34.075005, -0.23179197, 53.932278)
 
-[node name="House 2" parent="Housing Community" unique_id=2085830178 instance=ExtResource("50_3lh5x")]
+[node name="House 2" parent="Housing Community" unique_id=2085830178 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, -21.071514, -0.23179197, 53.910427)
 
-[node name="House 3" parent="Housing Community" unique_id=1631407995 instance=ExtResource("50_3lh5x")]
+[node name="House 3" parent="Housing Community" unique_id=1631407995 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, -7.960865, -0.23179197, 53.888393)
 
-[node name="House 4" parent="Housing Community" unique_id=355909900 instance=ExtResource("50_3lh5x")]
+[node name="House 4" parent="Housing Community" unique_id=355909900 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 5.105753, -0.23179197, 53.866436)
 
-[node name="House 5" parent="Housing Community" unique_id=346244160 instance=ExtResource("50_3lh5x")]
+[node name="House 5" parent="Housing Community" unique_id=346244160 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 18.103228, -0.23179197, 53.844593)
 
-[node name="House 6" parent="Housing Community" unique_id=965790678 instance=ExtResource("50_3lh5x")]
+[node name="House 6" parent="Housing Community" unique_id=965790678 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 31.14485, -0.23179197, 53.822678)
 
-[node name="House3" parent="Housing Community" unique_id=866675046 instance=ExtResource("50_3lh5x")]
+[node name="House3" parent="Housing Community" unique_id=866675046 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, -34.00258, -0.23179197, 97.03118)
 
-[node name="House 26" parent="Housing Community" unique_id=1369205984 instance=ExtResource("50_3lh5x")]
+[node name="House 26" parent="Housing Community" unique_id=1369205984 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, -20.999086, -0.23179197, 97.00933)
 
-[node name="House 27" parent="Housing Community" unique_id=881665293 instance=ExtResource("50_3lh5x")]
+[node name="House 27" parent="Housing Community" unique_id=881665293 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, -7.8884377, -0.23179197, 96.9873)
 
-[node name="House 28" parent="Housing Community" unique_id=2030448344 instance=ExtResource("50_3lh5x")]
+[node name="House 28" parent="Housing Community" unique_id=2030448344 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 5.17818, -0.23179197, 96.96534)
 
-[node name="House 29" parent="Housing Community" unique_id=1670441725 instance=ExtResource("50_3lh5x")]
+[node name="House 29" parent="Housing Community" unique_id=1670441725 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 18.175655, -0.23179197, 96.9435)
 
-[node name="House 30" parent="Housing Community" unique_id=1016455508 instance=ExtResource("50_3lh5x")]
+[node name="House 30" parent="Housing Community" unique_id=1016455508 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 31.217278, -0.23179197, 96.921585)
 
-[node name="House 88" parent="Housing Community" unique_id=2120492294 instance=ExtResource("50_3lh5x")]
+[node name="House 88" parent="Housing Community" unique_id=2120492294 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.99999857, 0, 0.0016804878, 0, 1, 0, -0.0016804878, 0, 0.99999857, 43.250313, -0.23179197, 96.90136)
 
-[node name="House7" parent="Housing Community" unique_id=1377448676 instance=ExtResource("50_3lh5x")]
+[node name="House7" parent="Housing Community" unique_id=1377448676 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99999774, 0, -0.0021186129, 0, 1, 0, 0.0021186129, 0, -0.99999774, 44.53031, -0.23179197, 84.18399)
 
-[node name="House2" parent="Housing Community" unique_id=1238023868 instance=ExtResource("50_3lh5x")]
+[node name="House2" parent="Housing Community" unique_id=1238023868 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.9999401, 0, -0.01094346, 0, 1, 0, 0.01094346, 0, -0.9999401, -34.024414, -0.23179197, 84.03768)
 
-[node name="House 21" parent="Housing Community" unique_id=1049584195 instance=ExtResource("50_3lh5x")]
+[node name="House 21" parent="Housing Community" unique_id=1049584195 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.9999401, 0, -0.01094346, 0, 1, 0, 0.01094346, 0, -0.9999401, -21.020922, -0.23179197, 84.01583)
 
-[node name="House 22" parent="Housing Community" unique_id=1707328728 instance=ExtResource("50_3lh5x")]
+[node name="House 22" parent="Housing Community" unique_id=1707328728 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.9999401, 0, -0.01094346, 0, 1, 0, 0.01094346, 0, -0.9999401, -7.910273, -0.23179197, 83.9938)
 
-[node name="House 23" parent="Housing Community" unique_id=1246753398 instance=ExtResource("50_3lh5x")]
+[node name="House 23" parent="Housing Community" unique_id=1246753398 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.9999401, 0, -0.01094346, 0, 1, 0, 0.01094346, 0, -0.9999401, 5.156345, -0.23179197, 83.97184)
 
-[node name="House 24" parent="Housing Community" unique_id=1920401531 instance=ExtResource("50_3lh5x")]
+[node name="House 24" parent="Housing Community" unique_id=1920401531 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.9999401, 0, -0.01094346, 0, 1, 0, 0.01094346, 0, -0.9999401, 18.15382, -0.23179197, 83.95)
 
-[node name="House 25" parent="Housing Community" unique_id=507401821 instance=ExtResource("50_3lh5x")]
+[node name="House 25" parent="Housing Community" unique_id=507401821 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.9999401, 0, -0.01094346, 0, 1, 0, 0.01094346, 0, -0.9999401, 31.195442, -0.23179197, 83.92808)
 
-[node name="House 7" parent="Housing Community" unique_id=525460560 instance=ExtResource("50_3lh5x")]
+[node name="House 7" parent="Housing Community" unique_id=525460560 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.73569757, 0, 0.67731, 0, 1, 0, -0.67731, 0, 0.73569757, 46.371902, -0.23179197, 47.679676)
 
-[node name="House 14" parent="Housing Community" unique_id=1563924662 instance=ExtResource("50_3lh5x")]
+[node name="House 14" parent="Housing Community" unique_id=1563924662 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.78787607, 0, 0.6158335, 0, 1, 0, -0.6158335, 0, -0.78787607, 46.049767, -0.23179197, -47.07689)
 
-[node name="House 15" parent="Housing Community" unique_id=1496298019 instance=ExtResource("50_3lh5x")]
+[node name="House 15" parent="Housing Community" unique_id=1496298019 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99998313, 0, 0.005766197, 0, 1, 0, -0.005766197, 0, -0.99998313, 31.278236, -0.23179197, -52.175346)
 
-[node name="House 16" parent="Housing Community" unique_id=1608402979 instance=ExtResource("50_3lh5x")]
+[node name="House 16" parent="Housing Community" unique_id=1608402979 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99998313, 0, 0.005766197, 0, 1, 0, -0.005766197, 0, -0.99998313, 18.500257, -0.23179197, -52.249027)
 
-[node name="House 17" parent="Housing Community" unique_id=1666585298 instance=ExtResource("50_3lh5x")]
+[node name="House 17" parent="Housing Community" unique_id=1666585298 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99998313, 0, 0.005766197, 0, 1, 0, -0.005766197, 0, -0.99998313, 5.548975, -0.23179197, -52.323708)
 
-[node name="House 18" parent="Housing Community" unique_id=916322346 instance=ExtResource("50_3lh5x")]
+[node name="House 18" parent="Housing Community" unique_id=916322346 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99998313, 0, 0.005766197, 0, 1, 0, -0.005766197, 0, -0.99998313, -6.94736, -0.23179197, -52.395763)
 
-[node name="House 19" parent="Housing Community" unique_id=1312798363 instance=ExtResource("50_3lh5x")]
+[node name="House 19" parent="Housing Community" unique_id=1312798363 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99998313, 0, 0.005766197, 0, 1, 0, -0.005766197, 0, -0.99998313, -19.768635, -0.23179197, -52.469696)
 
-[node name="House 20" parent="Housing Community" unique_id=1939843565 instance=ExtResource("50_3lh5x")]
+[node name="House 20" parent="Housing Community" unique_id=1939843565 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99998313, 0, 0.005766197, 0, 1, 0, -0.005766197, 0, -0.99998313, -32.56368, -0.23179197, -52.543476)
 
-[node name="House 60" parent="Housing Community" unique_id=1042094343 instance=ExtResource("50_3lh5x")]
+[node name="House 60" parent="Housing Community" unique_id=1042094343 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.9999972, 0, -0.002256507, 0, 1, 0, 0.002256507, 0, 0.9999972, 31.474651, -0.23179197, -86.23801)
 
-[node name="House 61" parent="Housing Community" unique_id=650489213 instance=ExtResource("50_3lh5x")]
+[node name="House 61" parent="Housing Community" unique_id=650489213 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.9999972, 0, -0.002256507, 0, 1, 0, 0.002256507, 0, 0.9999972, 18.696672, -0.23179197, -86.31169)
 
-[node name="House 62" parent="Housing Community" unique_id=561192567 instance=ExtResource("50_3lh5x")]
+[node name="House 62" parent="Housing Community" unique_id=561192567 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.9999972, 0, -0.002256507, 0, 1, 0, 0.002256507, 0, 0.9999972, 5.7453904, -0.23179197, -86.38637)
 
-[node name="House 63" parent="Housing Community" unique_id=678029646 instance=ExtResource("50_3lh5x")]
+[node name="House 63" parent="Housing Community" unique_id=678029646 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.9999972, 0, -0.002256507, 0, 1, 0, 0.002256507, 0, 0.9999972, -6.7509446, -0.23179197, -86.45843)
 
-[node name="House 64" parent="Housing Community" unique_id=1277877222 instance=ExtResource("50_3lh5x")]
+[node name="House 64" parent="Housing Community" unique_id=1277877222 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.9999972, 0, -0.002256507, 0, 1, 0, 0.002256507, 0, 0.9999972, -19.57222, -0.23179197, -86.532364)
 
-[node name="House 65" parent="Housing Community" unique_id=474184502 instance=ExtResource("50_3lh5x")]
+[node name="House 65" parent="Housing Community" unique_id=474184502 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.9999972, 0, -0.002256507, 0, 1, 0, 0.002256507, 0, 0.9999972, -32.367264, -0.23179197, -86.60614)
 
-[node name="House 66" parent="Housing Community" unique_id=1151026509 instance=ExtResource("50_3lh5x")]
+[node name="House 66" parent="Housing Community" unique_id=1151026509 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99996096, 0, 0.008808939, 0, 1, 0, -0.008808939, 0, -0.99996096, 31.508768, -0.23179197, -101.357086)
 
-[node name="House 67" parent="Housing Community" unique_id=1712754078 instance=ExtResource("50_3lh5x")]
+[node name="House 67" parent="Housing Community" unique_id=1712754078 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99996096, 0, 0.008808939, 0, 1, 0, -0.008808939, 0, -0.99996096, 18.73079, -0.23179197, -101.43077)
 
-[node name="House 68" parent="Housing Community" unique_id=1646883200 instance=ExtResource("50_3lh5x")]
+[node name="House 68" parent="Housing Community" unique_id=1646883200 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99996096, 0, 0.008808939, 0, 1, 0, -0.008808939, 0, -0.99996096, 5.7795067, -0.23179197, -101.50545)
 
-[node name="House 69" parent="Housing Community" unique_id=363119649 instance=ExtResource("50_3lh5x")]
+[node name="House 69" parent="Housing Community" unique_id=363119649 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99996096, 0, 0.008808939, 0, 1, 0, -0.008808939, 0, -0.99996096, -6.7168283, -0.23179197, -101.57751)
 
-[node name="House 70" parent="Housing Community" unique_id=408919763 instance=ExtResource("50_3lh5x")]
+[node name="House 70" parent="Housing Community" unique_id=408919763 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99996096, 0, 0.008808939, 0, 1, 0, -0.008808939, 0, -0.99996096, -19.538103, -0.23179197, -101.65144)
 
-[node name="House 71" parent="Housing Community" unique_id=464588129 instance=ExtResource("50_3lh5x")]
+[node name="House 71" parent="Housing Community" unique_id=464588129 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.99996096, 0, 0.008808939, 0, 1, 0, -0.008808939, 0, -0.99996096, -32.33315, -0.23179197, -101.72522)
 
-[node name="House 8" parent="Housing Community" unique_id=977378852 instance=ExtResource("50_3lh5x")]
+[node name="House 8" parent="Housing Community" unique_id=977378852 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.006648278, 0, 0.99997795, 0, 1, 0, -0.99997795, 0, 0.006648278, 53.44605, -0.23179197, 32.555622)
 
-[node name="House 9" parent="Housing Community" unique_id=1202018547 instance=ExtResource("50_3lh5x")]
+[node name="House 9" parent="Housing Community" unique_id=1202018547 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.004981257, 0, 0.99998754, 0, 1, 0, -0.99998754, 0, -0.004981257, 53.45961, -0.23179197, 19.641453)
 
-[node name="House 10" parent="Housing Community" unique_id=216799487 instance=ExtResource("50_3lh5x")]
+[node name="House 10" parent="Housing Community" unique_id=216799487 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.0031018741, 0, 0.9999952, 0, 1, 0, -0.9999952, 0, -0.0031018741, 53.384056, -0.23179197, 6.7688365)
 
-[node name="House 11" parent="Housing Community" unique_id=1052880789 instance=ExtResource("50_3lh5x")]
+[node name="House 11" parent="Housing Community" unique_id=1052880789 instance=ExtResource("53_c05md")]
 transform = Transform3D(-0.0015236326, 0, 0.9999988, 0, 1, 0, -0.9999988, 0, -0.0015236326, 53.21528, -0.23179197, -6.34494)
 
-[node name="House 12" parent="Housing Community" unique_id=1754776137 instance=ExtResource("50_3lh5x")]
+[node name="House 12" parent="Housing Community" unique_id=1754776137 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.0013817586, 0, 0.99999905, 0, 1, 0, -0.99999905, 0, 0.0013817586, 53.22017, -0.23179197, -19.392456)
 
-[node name="House 13" parent="Housing Community" unique_id=630951944 instance=ExtResource("50_3lh5x")]
+[node name="House 13" parent="Housing Community" unique_id=630951944 instance=ExtResource("53_c05md")]
 transform = Transform3D(0.0020447634, 0, 0.9999979, 0, 1, 0, -0.9999979, 0, 0.0020447634, 53.231606, -0.23179197, -32.35374)
 
 [node name="Wilderness Scenery" type="Node" parent="." unique_id=1359741097]
+
+[node name="BackgroundMusic" type="AudioStreamPlayer3D" parent="." unique_id=1011499378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 28.947157, 0)
+stream = ExtResource("54_usqa8")
+volume_db = -15.0
+autoplay = true
 
 [connection signal="body_entered" from="Jump Boost Area" to="Jump Boost Area" method="_on_body_entered"]
 [connection signal="body_entered" from="Portal 1a" to="Portal 1a" method="_on_body_entered"]

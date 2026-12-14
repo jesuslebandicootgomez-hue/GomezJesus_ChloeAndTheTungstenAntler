@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ckv5io2t4cplv"
+path="res://.godot/imported/FF8_Waltz for the Moon.mp3-36f914ea40f38eae33b34617e86a0dbd.mp3str"
+
+[deps]
+
+source_file="res://Sounds and Music/FF8_Waltz for the Moon.mp3"
+dest_files=["res://.godot/imported/FF8_Waltz for the Moon.mp3-36f914ea40f38eae33b34617e86a0dbd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

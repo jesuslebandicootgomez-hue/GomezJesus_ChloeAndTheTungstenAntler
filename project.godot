@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Chloe and the Tungsten Antler Tutorial Project (Editing Copy)"
-run/main_scene="uid://bclujejruiy2g"
+run/main_scene="uid://chwehhuvrn3jf"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://b6ofc54s0o5pl"
 
 [display]
 

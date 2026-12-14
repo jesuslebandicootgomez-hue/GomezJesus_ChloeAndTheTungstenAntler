@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://chwehhuvrn3jf"]
+
+[ext_resource type="Script" uid="uid://cgx74h08r12co" path="res://Scripts/play_button.gd" id="1_28flt"]
+[ext_resource type="Script" uid="uid://cr6m2c1s7xh2b" path="res://Scripts/quit_button.gd" id="2_48xlc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sq2hu"]
+font_size = 40
+
+[node name="MainMenu" type="Node3D" unique_id=754722452]
+
+[node name="Background" type="TextureRect" parent="." unique_id=1404389496]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Game Title" type="Label" parent="." unique_id=266017393]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -270.0
+offset_top = 10.0
+offset_right = 324.0
+offset_bottom = 120.0
+grow_horizontal = 2
+text = "Chloe and The Tungsten Antler"
+label_settings = SubResource("LabelSettings_sq2hu")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Play_Button" type="Button" parent="." unique_id=1059828701]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -195.0
+offset_top = 152.0
+offset_right = 259.0
+offset_bottom = 347.0
+grow_horizontal = 2
+text = "Start Adventure"
+script = ExtResource("1_28flt")
+
+[node name="Quit_Button" type="Button" parent="." unique_id=602227813]
+offset_left = 383.0
+offset_top = 401.0
+offset_right = 838.0
+offset_bottom = 592.0
+text = "Quit Game"
+script = ExtResource("2_48xlc")
+
+[connection signal="pressed" from="Play_Button" to="Play_Button" method="_on_play_button_pressed"]
+[connection signal="pressed" from="Quit_Button" to="Quit_Button" method="_on_quit_button_pressed"]
